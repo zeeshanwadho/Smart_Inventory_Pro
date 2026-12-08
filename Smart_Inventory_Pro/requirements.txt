@@ -1,6 +1,0 @@
-streamlit>=1.35,<2
-pandas>=2.0
-plotly>=5.20
-PyJWT>=2.8
-Werkzeug>=3.0
-pytest>=8.0
